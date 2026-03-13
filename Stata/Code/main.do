@@ -3,15 +3,16 @@
 *******************************************************************************/
 
 	* Set version
+	version 18.0
 
 	* Set project global(s)	
 	// User: you 
 	display "`c(username)'" 	//Check username and copy to set project globals by user
 	
 	* Add file paths to DataWork folder and the Github folder for RRF2024
-	if "`c(username)'" == "" {
-        global onedrive "???/DataWork"
-		global github 	"???/GitHub-rrf-25"
+	if "`c(username)'" == "JESUSMU" {
+        global onedrive "C:/Users/JESUSMU/OneDrive - Inter-American Development Bank Group/DataWork"
+		global github 	"C:/Users/JESUSMU/OneDrive - Inter-American Development Bank Group/GitHub-rrf-25"
     }
 	
 	
@@ -20,8 +21,9 @@
 	global code 	"${github}/Stata/Code"
 	global outputs 	"${github}/Stata/Outputs"
 	
-
-
+	sysdir set PLUS "${code}/ado"
+	net set ado "${code}/ado"
+	
 	* Install packages 
 	local user_commands	ietoolkit iefieldkit winsor sumstats estout keeporder grc1leg2 //Add required user-written commands
 
