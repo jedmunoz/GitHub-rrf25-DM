@@ -11,8 +11,8 @@
 	
 	* Add file paths to DataWork folder and the Github folder for RRF2024
 	if "`c(username)'" == "JESUSMU" {
-        global onedrive "C:/Users/JESUSMU/OneDrive - Inter-American Development Bank Group/DataWork"
-		global github 	"C:/Users/JESUSMU/OneDrive - Inter-American Development Bank Group/GitHub-rrf-25"
+        *global onedrive "C:/Users/JESUSMU/OneDrive - Inter-American Development Bank Group/DataWork"
+		global github 	"C:/Users/JESUSMU/OneDrive - Inter-American Development Bank Group/GitHub/GitHub-rrf25-DM"
     }
 	
 	
@@ -22,7 +22,7 @@
 	global outputs 	"${github}/Stata/Outputs"
 	
 	sysdir set PLUS "${code}/ado"
-	net set ado "${code}/ado"
+	*net set ado "${code}/ado"
 	
 	* Install packages 
 	local user_commands	ietoolkit iefieldkit winsor sumstats estout keeporder grc1leg2 //Add required user-written commands
